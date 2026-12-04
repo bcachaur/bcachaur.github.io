@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>彩虹男gary直播_游戏实况回放_深夜连麦互动</title>
+<meta name="description" content="彩虹男gary直播是聚焦主播Gary游戏实况与深夜连麦的独立社区，收录每周直播回放、名场面剪辑、连麦语录、设备与开播时间表，适合长期追播的游戏观众与剪辑爱好者查阅。">
+<meta name="keywords" content="Gary游戏实况,深夜连麦,直播回放,名场面剪辑,开播时间表">
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#141b24;
+  --panel:#18212c;
+  --panel-2:#1f2a37;
+  --line:#2a3646;
+  --line-soft:#223040;
+  --text:#e8eef6;
+  --text-2:#a9b8ca;
+  --text-3:#7d8fa5;
+  --brand:#ffb84d;
+  --brand-2:#ff7a59;
+  --accent:#4fd1c5;
+  --violet:#8b7bff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1320px;
+  --header-h:64px;
+  --notice-h:38px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1000px 500px at 85% -10%, rgba(139,123,255,.14), transparent 60%),
+    radial-gradient(800px 420px at 5% 0%, rgba(255,184,77,.10), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+button{font-family:inherit}
+
+/* 公告条 + 页头 吸顶 */
+.sticky-top{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(13,17,23,.88);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  height:var(--notice-h);
+  display:flex;align-items:center;gap:10px;
+  font-size:12.5px;color:var(--text-2);
+  padding:0 20px;
+  border-bottom:1px solid var(--line-soft);
+  overflow:hidden;white-space:nowrap;
+}
+.notice-bar .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand-2);
+  box-shadow:0 0 0 4px rgba(255,122,89,.16);flex:0 0 auto;
+}
+.notice-bar b{color:var(--brand)}
+.notice-bar .sep{color:var(--text-3)}
+.notice-bar .scroll{overflow:hidden;text-overflow:ellipsis}
+
+.site-header{
+  height:var(--header-h);
+  display:flex;align-items:center;
+  gap:18px;
+  padding:0 20px;
+  max-width:var(--maxw);
+  margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,#ff7a59,#ffb84d 45%,#4fd1c5 100%);
+  display:grid;place-items:center;
+  box-shadow:0 6px 18px rgba(255,122,89,.28);
+}
+.brand-name{font-size:16.5px;font-weight:800;letter-spacing:.4px;white-space:nowrap}
+.brand-name em{font-style:normal;color:var(--brand)}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+.nav a{
+  font-size:13.5px;color:var(--text-2);
+  padding:7px 11px;border-radius:8px;
+  transition:.18s;white-space:nowrap;
+}
+.nav a:hover{color:var(--text);background:var(--panel-2)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:5px 9px;
+}
+.search input{
+  background:transparent;border:0;outline:none;color:var(--text);
+  width:150px;font-size:13px;
+}
+.search input::placeholder{color:var(--text-3)}
+.search button{
+  background:transparent;border:0;color:var(--text-3);cursor:pointer;
+  font-size:13px;padding:2px 4px;border-radius:6px;
+}
+.search button:hover{color:var(--brand)}
+.btn-live{
+  font-size:13px;font-weight:700;
+  padding:8px 14px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#1a1206;white-space:nowrap;
+}
+.menu-toggle{display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:7px 11px;cursor:pointer;font-size:14px}
+
+/* 首屏 */
+.hero{
+  max-width:var(--maxw);margin:0 auto;
+  padding:46px 20px 34px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;color:var(--accent);
+  border:1px solid rgba(79,209,197,.35);
+  background:rgba(79,209,197,.08);
+  padding:5px 12px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  letter-spacing:-.5px;
+  background:linear-gradient(100deg,#fff 10%,#ffd9a0 55%,#ff9f7e 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:16px;
+}
+.hero-lead{font-size:16px;color:var(--text-2);max-width:560px;margin-bottom:24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 20px;border-radius:11px;font-size:14px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#1a1206}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(255,150,80,.3)}
+.btn-ghost{background:var(--panel);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div{font-size:12.5px;color:var(--text-3)}
+.hero-stats strong{display:block;font-size:22px;color:var(--text);font-weight:800;letter-spacing:-.4px}
+
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);
+  background:linear-gradient(160deg,#1b2532,#121821);
+  box-shadow:var(--shadow);
+  aspect-ratio:5/4;
+  display:grid;place-items:center;
+}
+.hero-visual svg{width:100%;height:100%;display:block}
+.hero-badge{
+  position:absolute;left:14px;top:14px;
+  font-size:11.5px;font-weight:700;letter-spacing:.6px;
+  padding:5px 10px;border-radius:7px;
+  background:rgba(255,122,89,.16);color:#ffb0a0;
+  border:1px solid rgba(255,122,89,.4);
+  display:flex;align-items:center;gap:6px;
+}
+.hero-badge span{width:6px;height:6px;border-radius:50%;background:var(--brand-2);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-caption{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  background:rgba(10,14,20,.72);backdrop-filter:blur(8px);
+  border:1px solid var(--line);
+  border-radius:12px;padding:11px 14px;
+  font-size:12.5px;color:var(--text-2);
+}
+.hero-caption b{color:var(--text);display:block;font-size:13.5px;margin-bottom:3px}
+
+/* 布局 */
+.layout{
+  max-width:var(--maxw);margin:0 auto;
+  padding:0 20px 60px;
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 258px;
+  gap:28px;
+  align-items:start;
+}
+.col-left,.col-right{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 16px)}
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px;
+}
+.panel + .panel{margin-top:16px}
+.panel-title{
+  font-size:12px;letter-spacing:1.6px;color:var(--text-3);
+  text-transform:uppercase;margin-bottom:12px;font-weight:700;
+}
+.channel-list{display:flex;flex-direction:column;gap:2px}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:13.5px;color:var(--text-2);
+  padding:8px 10px;border-radius:8px;transition:.16s;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--brand)}
+.channel-list a i{
+  font-style:normal;font-size:11px;color:var(--text-3);
+}
+main{min-width:0}
+section{margin-bottom:40px;scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 20px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{font-size:21px;letter-spacing:-.3px}
+.sec-head h2 span{color:var(--brand)}
+.sec-head .hint{font-size:12.5px;color:var(--text-3)}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(150deg,rgba(255,184,77,.07),rgba(139,123,255,.07));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:22px 24px;
+}
+.overview p{color:var(--text-2);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--brand)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,184,77,.45);box-shadow:var(--shadow)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-title{font-size:15px;font-weight:700;letter-spacing:-.2px}
+.card-desc{font-size:12.8px;color:var(--text-2);line-height:1.65;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11px;padding:2.5px 8px;border-radius:6px;
+  background:var(--panel-2);color:var(--text-2);border:1px solid var(--line-soft);
+  white-space:nowrap;
+}
+.tag.hot{background:rgba(255,122,89,.14);color:#ffb0a0;border-color:rgba(255,122,89,.3)}
+.tag.cyan{background:rgba(79,209,197,.12);color:#9be8e0;border-color:rgba(79,209,197,.3)}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3)}
+
+/* 最新更新列表 */
+.update-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.update-item{
+  display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;
+  padding:13px 16px;border-bottom:1px solid var(--line-soft);
+  transition:.16s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:var(--panel-2)}
+.u-time{font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.u-name{font-size:14px;font-weight:600}
+.u-desc{font-size:12.5px;color:var(--text-2)}
+.u-badge{font-size:11px;padding:3px 9px;border-radius:6px;background:rgba(79,209,197,.12);color:#9be8e0;border:1px solid rgba(79,209,197,.28);white-space:nowrap}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+.filter-bar button{
+  background:var(--panel);border:1px solid var(--line);color:var(--text-2);
+  padding:7px 15px;border-radius:999px;font-size:13px;cursor:pointer;transition:.16s;
+}
+.filter-bar button:hover{color:var(--text);border-color:var(--text-3)}
+.filter-bar button.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#1a1206;border-color:transparent;font-weight:700}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:14px 15px;
+  transition:.18s;display:block;
+}
+.cat-card:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-card b{display:block;font-size:14px;margin-bottom:4px}
+.cat-card span{font-size:11.5px;color:var(--text-3)}
+.cat-card.hide{display:none}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px 28px;
+}
+.deep h3{font-size:16.5px;margin:22px 0 10px;color:var(--brand);display:flex;align-items:center;gap:9px}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{content:"";width:4px;height:16px;border-radius:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.deep p{color:var(--text-2);font-size:14.5px}
+.deep ul li{color:var(--text-2);font-size:14.5px}
+.deep strong{color:var(--text)}
+
+/* 体验指南 步骤 */
+.steps{display:grid;gap:12px;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:40px 1fr;gap:15px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:16px 18px;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:15px;font-weight:800;color:var(--brand);
+  border-right:1px solid var(--line);padding-right:12px;
+  display:flex;align-items:center;
+}
+.step b{display:block;font-size:14.5px;margin-bottom:4px}
+.step p{font-size:13px;color:var(--text-2);margin:0}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;
+}
+details[open]{border-color:rgba(255,184,77,.4)}
+summary{
+  cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:600;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:18px;font-weight:400;flex:0 0 auto}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 15px;font-size:13.5px;color:var(--text-2);margin:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:13px 15px;
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;color:#101820;
+}
+.comment .name{font-size:12.5px;color:var(--text);font-weight:600}
+.comment p{font-size:13px;color:var(--text-2);margin:0;line-height:1.65}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px;transition:.18s;
+}
+.news-item:hover{border-color:rgba(139,123,255,.5)}
+.news-item img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+.news-item h4{font-size:14px;margin-bottom:4px}
+.news-item .date{font-size:11.5px;color:var(--text-3);margin-bottom:4px}
+.news-item p{font-size:12.5px;color:var(--text-2);margin:0}
+
+/* 推荐标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  font-size:13px;padding:7px 14px;border-radius:9px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text-2);
+  transition:.16s;
+}
+.tag-index a:hover{color:var(--brand);border-color:var(--brand);background:var(--panel-2)}
+
+/* 榜单 */
+.rank-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-item{
+  display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;
+  padding:12px 16px;border-bottom:1px solid var(--line-soft);transition:.16s;
+}
+.rank-item:last-child{border-bottom:0}
+.rank-item:hover{background:var(--panel-2)}
+.rank-no{font-size:16px;font-weight:800;color:var(--text-3);text-align:center;font-variant-numeric:tabular-nums}
+.rank-item:nth-child(1) .rank-no{color:var(--brand-2)}
+.rank-item:nth-child(2) .rank-no{color:var(--brand)}
+.rank-item:nth-child(3) .rank-no{color:var(--accent)}
+.rank-name{font-size:14px;font-weight:600}
+.rank-sub{font-size:11.5px;color:var(--text-3)}
+.rank-val{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* 右栏 */
+.hot-list{display:flex;flex-direction:column;gap:11px}
+.hot-item{display:flex;gap:10px;align-items:flex-start;font-size:13px}
+.hot-item .n{
+  flex:0 0 auto;width:19px;height:19px;border-radius:6px;
+  background:var(--panel-2);color:var(--text-3);font-size:11px;font-weight:800;
+  display:grid;place-items:center;margin-top:3px;
+}
+.hot-item:nth-child(-n+3) .n{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#1a1206}
+.hot-item b{font-weight:600;color:var(--text);display:block;font-size:13px}
+.hot-item span{font-size:11.5px;color:var(--text-3)}
+.sched{display:flex;flex-direction:column;gap:9px;font-size:12.8px}
+.sched-row{display:flex;justify-content:space-between;gap:8px;padding-bottom:8px;border-bottom:1px dashed var(--line-soft)}
+.sched-row:last-child{border-bottom:0;padding-bottom:0}
+.sched-row span:first-child{color:var(--text-3)}
+.sched-row span:last-child{color:var(--text)}
+
+/* 页尾 */
+.site-footer{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(24,33,44,.5),rgba(13,17,23,.9));
+  margin-top:20px;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:40px 20px 26px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.footer-brand p{font-size:13px;color:var(--text-3);margin-top:12px;max-width:300px}
+.footer-col h5{font-size:12px;letter-spacing:1.4px;color:var(--text-3);margin-bottom:12px;text-transform:uppercase}
+.footer-col a{display:block;font-size:13px;color:var(--text-2);padding:3px 0}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid var(--line-soft);padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);
+}
+.no-result{font-size:13px;color:var(--text-3);padding:16px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius-sm);display:none}
+
+@media (max-width:1180px){
+  .layout{grid-template-columns:186px minmax(0,1fr);gap:24px}
+  .col-right{position:static;grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .col-right .panel + .panel{margin-top:0}
+}
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:34px}
+  .hero-visual{max-width:520px}
+  .nav{display:none}
+  .menu-toggle{display:block}
+  .nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg-soft);border-bottom:1px solid var(--line);
+    padding:12px 16px;flex-direction:column;gap:2px;
+  }
+  .site-header{position:relative;flex-wrap:wrap}
+  .layout{grid-template-columns:1fr}
+  .col-left{position:static}
+  .col-left .panel{padding:12px}
+  .channel-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channel-list a{background:var(--panel-2);border:1px solid var(--line-soft);font-size:12.5px;padding:6px 11px}
+  .channel-list a i{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  .search input{width:110px}
+  .notice-bar{font-size:11.5px;padding:0 14px}
+  .hero{padding:26px 16px}
+  .layout{padding:0 16px 44px}
+  .update-item{grid-template-columns:64px 1fr;gap:10px}
+  .u-badge{grid-column:2;justify-self:start}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .col-right{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .deep{padding:20px 16px}
+  .comments{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .header-tools .btn-live{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar">
+    <span class="dot"></span>
+    <span class="scroll"><b>本周更新</b> 深夜连麦第 41 期回放已上线 <span class="sep">·</span> 12 月 5 日《雾港夜航》实况直播预约开启 <span class="sep">·</span> 新增 6 条名场面剪辑</span>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="彩虹男gary直播首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13Z" stroke="#1a1206" stroke-width="1.8"/>
+          <path d="M9 9.2l6 2.8-6 2.8V9.2Z" fill="#1a1206"/>
+        </svg>
+      </span>
+      <span class="brand-name">彩虹男gary<em>直播</em></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">频道</button>
+    <nav class="nav" id="mainNav" aria-label="主题导航">
+      <a href="#feat">精选回放</a>
+      <a href="#latest">最新更新</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">社区评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索回放 / 连麦 / 剪辑" aria-label="站内搜索">
+        <button type="button" id="searchBtn" aria-label="执行搜索">搜</button>
+      </div>
+      <a class="btn-live" href="#latest">开播时间表</a>
+    </div>
+  </header>
+</div>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div>
+    <span class="hero-tag"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block"></span> 独立追播社区 · 非官方账号</span>
+    <h1>彩虹男gary直播</h1>
+    <p class="hero-lead">围绕主播 Gary 的游戏实况与深夜连麦建立的回放档案站：按节目类型归档每周直播、整理名场面剪辑与原声语录，并给出开播时间表与设备配置参考，方便长期追播与做二创的朋友快速定位到具体一期。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#feat">看本期精选回放</a>
+      <a class="btn btn-ghost" href="#latest">查最新更新动态</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>186</strong>期已归档回放</div>
+      <div><strong>41</strong>期深夜连麦</div>
+      <div><strong>920+</strong>条名场面剪辑</div>
+      <div><strong>每周四</strong>固定开播</div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <svg viewBox="0 0 500 400" role="img" aria-label="彩虹男gary直播深夜连麦直播画面示意">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffb84d" stop-opacity=".9"/>
+          <stop offset=".55" stop-color="#8b7bff" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#4fd1c5" stop-opacity=".8"/>
+        </linearGradient>
+        <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#1b2532"/>
+          <stop offset="1" stop-color="#121821"/>
+        </linearGradient>
+      </defs>
+      <rect width="500" height="400" fill="url(#g2)"/>
+      <circle cx="140" cy="120" r="90" fill="url(#g1)" opacity=".22"/>
+      <circle cx="380" cy="270" r="110" fill="url(#g1)" opacity=".16"/>
+      <g stroke="#2a3646" stroke-width="1">
+        <line x1="0" y1="300" x2="500" y2="300"/>
+        <line x1="0" y1="330" x2="500" y2="330"/>
+      </g>
+      <g>
+        <rect x="60" y="70" width="150" height="90" rx="10" fill="#1f2a37" stroke="#2a3646"/>
+        <path d="M85 145 L105 105 L125 130 L145 88 L170 120" fill="none" stroke="#ffb84d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="170" cy="120" r="4" fill="#ff7a59"/>
+      </g>
+      <g>
+        <rect x="230" y="52" width="210" height="128" rx="12" fill="#1f2a37" stroke="#2a3646"/>
+        <circle cx="278" cy="104" r="20" fill="url(#g1)" opacity=".85"/>
+        <rect x="310" y="86" width="106" height="9" rx="4.5" fill="#3a4a5e"/>
+        <rect x="310" y="104" width="80" height="9" rx="4.5" fill="#2e3d4f"/>
+        <rect x="252" y="138" width="150" height="8" rx="4" fill="#2e3d4f"/>
+        <rect x="252" y="154" width="110" height="8" rx="4" fill="#283647"/>
+      </g>
+      <g>
+        <rect x="60" y="196" width="380" height="86" rx="12" fill="#1f2a37" stroke="#2a3646"/>
+        <rect x="78" y="212" width="46" height="46" rx="10" fill="url(#g1)" opacity=".7"/>
+        <rect x="136" y="216" width="140" height="9" rx="4.5" fill="#3a4a5e"/>
+        <rect x="136" y="234" width="210" height="8" rx="4" fill="#2e3d4f"/>
+        <rect x="136" y="250" width="170" height="8" rx="4" fill="#283647"/>
+      </g>
+      <g>
+        <rect x="60" y="300" width="120" height="34" rx="9" fill="#4fd1c5" opacity=".16" stroke="#4fd1c5" stroke-opacity=".45"/>
+        <rect x="80" y="312" width="60" height="9" rx="4.5" fill="#4fd1c5" opacity=".8"/>
+        <rect x="196" y="300" width="120" height="34" rx="9" fill="#ffb84d" opacity=".14" stroke="#ffb84d" stroke-opacity=".45"/>
+        <rect x="216" y="312" width="60" height="9" rx="4.5" fill="#ffb84d" opacity=".8"/>
+        <rect x="332" y="300" width="108" height="34" rx="9" fill="#8b7bff" opacity=".14" stroke="#8b7bff" stroke-opacity=".45"/>
+        <rect x="352" y="312" width="52" height="9" rx="4.5" fill="#8b7bff" opacity=".8"/>
+      </g>
+    </svg>
+    <div class="hero-badge"><span></span> LIVE 回放整理中</div>
+    <div class="hero-caption">
+      <b>深夜连麦第 41 期 · 冬夜电台特辑</b>
+      连麦嘉宾 6 位，含《雾港夜航》首播试玩与听众投稿环节。
+    </div>
+  </div>
+</section>
+
+<div class="layout">
+
+  <aside class="col-left" aria-label="频道索引">
+    <div class="panel">
+      <div class="panel-title">频道</div>
+      <nav class="channel-list">
+        <a href="#feat">精选回放 <i>186</i></a>
+        <a href="#latest">最新更新 <i>12</i></a>
+        <a href="#cats">节目分类 <i>8</i></a>
+        <a href="#deep">深度解析 <i>—</i></a>
+        <a href="#guide">观看路径 <i>—</i></a>
+        <a href="#faq">常见问题 <i>6</i></a>
+        <a href="#comments">社区评论 <i>16</i></a>
+        <a href="#news">相关资讯 <i>6</i></a>
+        <a href="#rank">回放榜单 <i>10</i></a>
+        <a href="#related">延伸推荐 <i>8</i></a>
+      </nav>
+    </div>
+    <div class="panel">
+      <div class="panel-title">本周开播</div>
+      <div class="sched">
+        <div class="sched-row"><span>周四 21:00</span><span>《雾港夜航》实况</span></div>
+        <div class="sched-row"><span>周五 23:30</span><span>深夜连麦电台</span></div>
+        <div class="sched-row"><span>周日 20:00</span><span>观众剪辑精选</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+
+    <section id="overview" aria-labelledby="overview-h">
+      <div class="sec-head">
+        <h2 id="overview-h">这个直播间在做什么</h2>
+        <span class="hint">游戏实况 · 深夜连麦 · 观众共创</span>
+      </div>
+      <div class="overview">
+        <p><strong>彩虹男gary直播</strong>的内容主要由三条线构成。第一条是游戏实况：以叙事向单机与独立游戏为主，常见的有《雾港夜航》《回声档案》《慢速列车》这类重氛围的作品，Gary 习惯边玩边念文本、拆解关卡设计，因此回放常被当作剧情梳理素材使用。</p>
+        <p>第二条是深夜连麦：固定在周五深夜开播，听众投稿念信、现场点歌、临时话题讨论，节奏松散但连续性很强，很多梗是在这类节目里长出来的。第三条是观众共创：观众自发剪辑名场面、做语录卡、整理时间线，社区里流通的剪辑版本往往比原始回放更易传播。</p>
+        <p>当前值得关注的具体内容有：第 41 期冬夜电台特辑、12 月 5 日《雾港夜航》新版本首播、以及持续更新的「Gary 语录卡」系列。想系统追播的人，可以从精选回放入手，再按分类去找自己偏好的游戏类型。</p>
+      </div>
+    </section>
+
+    <section id="feat" aria-labelledby="feat-h">
+      <div class="sec-head">
+        <h2 id="feat-h">精选<span>回放</span></h2>
+        <span class="hint">按口碑与信息密度挑选的 8 期</span>
+      </div>
+      <div class="card-grid" id="featureGrid">
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-wugang01/400/300" width="400" height="300" loading="lazy" alt="雾港夜航实况回放封面"></div>
+          <div class="card-body">
+            <div class="card-title">《雾港夜航》第 1—3 章实况</div>
+            <div class="tag-row"><span class="tag hot">叙事解谜</span><span class="tag">首次通关</span><span class="tag cyan">含剧情梳理</span></div>
+            <p class="card-desc">Gary 边玩边念航海日志，把三条支线的时间顺序讲清楚了。全程未跳文本，适合想补剧情又不想自己通关的人。时长 4 小时 12 分。</p>
+            <div class="card-meta"><span>回放 · 11 月 28 日</span><span>热度 9.4</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-lianmai41/400/300" width="400" height="300" loading="lazy" alt="深夜连麦第41期电台特辑封面"></div>
+          <div class="card-body">
+            <div class="card-title">深夜连麦第 41 期 · 冬夜电台</div>
+            <div class="tag-row"><span class="tag hot">连麦</span><span class="tag">听众投稿</span><span class="tag">现场点歌</span></div>
+            <p class="card-desc">六位听众连线聊「今年最舍不得删的一张截图」，后半段临时变成点歌环节。第 3 位连麦者的故事被剪成单条，播放量已破十万。</p>
+            <div class="card-meta"><span>回放 · 11 月 22 日</span><span>热度 9.7</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-huisheng02/400/300" width="400" height="300" loading="lazy" alt="回声档案全结局实况封面"></div>
+          <div class="card-body">
+            <div class="card-title">《回声档案》全结局实况</div>
+            <div class="tag-row"><span class="tag">恐怖悬疑</span><span class="tag hot">全结局</span><span class="tag cyan">含分析</span></div>
+            <p class="card-desc">一口气跑完五个结局并逐条对照线索表。Gary 在结尾用白板画了人物关系图，这一段被很多观众单独截出来当攻略用。</p>
+            <div class="card-meta"><span>回放 · 11 月 14 日</span><span>热度 9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-mansu03/400/300" width="400" height="300" loading="lazy" alt="慢速列车慢直播实况封面"></div>
+          <div class="card-body">
+            <div class="card-title">《慢速列车》无解说慢直播</div>
+            <div class="tag-row"><span class="tag">治愈</span><span class="tag">无解说</span><span class="tag">助眠向</span></div>
+            <p class="card-desc">三小时纯环境音，只有列车行驶与窗外雨声。Gary 全程只说了一句开场白，是频道里少见的极简实验场次。</p>
+            <div class="card-meta"><span>回放 · 11 月 9 日</span><span>热度 8.6</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-yulu04/400/300" width="400" height="300" loading="lazy" alt="Gary语录卡合集封面"></div>
+          <div class="card-body">
+            <div class="card-title">「Gary 语录卡」100 条合集</div>
+            <div class="tag-row"><span class="tag hot">名场面</span><span class="tag">语录</span><span class="tag">二创素材</span></div>
+            <p class="card-desc">从 186 期回放里挑出的 100 句原声，附带出处时间戳。多数是连麦时的即兴回应，也有几句游戏里的临场吐槽。</p>
+            <div class="card-meta"><span>合集 · 持续更新</span><span>热度 9.2</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-shebei05/400/300" width="400" height="300" loading="lazy" alt="Gary直播设备台面实拍封面"></div>
+          <div class="card-body">
+            <div class="card-title">直播设备与声卡调试实录</div>
+            <div class="tag-row"><span class="tag">设备</span><span class="tag cyan">参数公开</span><span class="tag">教程向</span></div>
+            <p class="card-desc">一次完整的调音过程，包含麦克风摆位、降噪阈值与监听音量。想模仿那种「近耳低语」音色的观众可以直接照抄参数。</p>
+            <div class="card-meta"><span>回放 · 10 月 31 日</span><span>热度 8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-jianji06/400/300" width="400" height="300" loading="lazy" alt="观众剪辑精选专场封面"></div>
+          <div class="card-body">
+            <div class="card-title">观众剪辑精选专场 第 6 回</div>
+            <div class="tag-row"><span class="tag">共创</span><span class="tag hot">剪辑</span><span class="tag">现场点评</span></div>
+            <p class="card-desc">Gary 现场看观众投稿的剪辑并逐条点评，讲了节奏卡点与字幕排版的具体问题。对做二创的人来说信息量最大的一类场次。</p>
+            <div class="card-meta"><span>回放 · 11 月 2 日</span><span>热度 8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/gary-xinnian07/400/300" width="400" height="300" loading="lazy" alt="跨年通宵连麦回放封面"></div>
+          <div class="card-body">
+            <div class="card-title">跨年通宵连麦 8 小时实录</div>
+            <div class="tag-row"><span class="tag">特别场</span><span class="tag">通宵</span><span class="tag cyan">高能片段多</span></div>
+            <p class="card-desc">从零点一路聊到早上八点，中途有观众接力讲故事。时长过长，建议从「凌晨三点段」开始看，那是全场情绪最高的一段。</p>
+            <div class="card-meta"><span>回放 · 1 月 1 日</span><span>热度 9.0</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的回放或剪辑，换个关键词试试，例如「连麦」「雾港」「语录」。</div>
+    </section>
+
+    <section id="latest" aria-labelledby="latest-h">
+      <div class="sec-head">
+        <h2 id="latest-h">最新<span>更新</span></h2>
+        <span class="hint">近两周的条目变动</span>
+      </div>
+      <div class="update-list">
+        <div class="update-item"><span class="u-time">12-02</span><div><div class="u-name">深夜连麦第 41 期回放上线</div><div class="u-desc">冬夜电台特辑完整版，含被剪掉的两段闲聊。</div></div><span class="u-badge">已上线</span></div>
+        <div class="update-item"><span class="u-time">12-01</span><div><div class="u-name">「Gary 语录卡」更新至第 100 条</div><div class="u-desc">新增 12 条，全部标注了出处时间戳。</div></div><span class="u-badge">更新</span></div>
+        <div class="update-item"><span class="u-time">11-30</span><div><div class="u-name">《雾港夜航》新版本直播预约开启</div><div class="u-desc">12 月 5 日 21:00 首播，含新增章节试玩。</div></div><span class="u-badge">预约</span></div>
+        <div class="update-item"><span class="u-time">11-29</span><div><div class="u-name">回放榜单第 4 期结算</div><div class="u-desc">《回声档案》全结局升至第二，连麦特辑仍居首。</div></div><span class="u-badge">榜单</span></div>
+        <div class="update-item"><span class="u-time">11-27</span><div><div class="u-name">观众剪辑精选专场 第 7 回征稿</div><div class="u-desc">本期主题「最想重看的一段」，截稿 12 月 8 日。</div></div><span class="u-badge">征稿</span></div>
+        <div class="update-item"><span class="u-time">11-25</span><div><div class="u-name">《慢速列车》无解说版补档</div><div class="u-desc">修复了原回放第 47 分钟的音轨断裂问题。</div></div><span class="u-badge">补档</span></div>
+        <div class="update-item"><span class="u-time">11-23</span><div><div class="u-name">连麦嘉宾名录新增 6 人</div><div class="u-desc">标注了每位嘉宾出场的期数与话题。</div></div><span class="u-badge">名录</span></div>
+        <div class="update-item"><span class="u-time">11-21</span><div><div class="u-name">设备参数页同步更新</div><div class="u-desc">更换麦克风后的降噪阈值已重新记录。</div></div><span class="u-badge">参数</span></div>
+        <div class="update-item"><span class="u-time">11-19</span><div><div class="u-name">名场面剪辑新增 6 条</div><div class="u-desc">来自第 38—40 期连麦，均为观众投稿。</div></div><span class="u-badge">剪辑</span></div>
+        <div class="update-item"><span class="u-time">11-17</span><div><div class="u-name">开播时间表调整</div><div class="u-desc">周五连麦改为 23:30 开播，比原先推迟半小时。</div></div><span class="u-badge">调整</span></div>
+        <div class="update-item"><span class="u-time">11-15</span><div><div class="u-name">《回声档案》线索表补完</div><div class="u-desc">补齐第五结局的两条隐藏线索说明。</div></div><span class="u-badge">补完</span></div>
+        <div class="update-item"><span class="u-time">11-12</span><div><div class="u-name">跨年通宵连麦确定录制</div><div class="u-desc">今年仍为 8 小时场，现已开放话题征集。</div></div><span class="u-badge">预告</span></div>
+      </div>
+    </section>
+
+    <section id="cats" aria-labelledby="cats-h">
+      <div class="sec-head">
+        <h2 id="cats-h">按类型<span>找节目</span></h2>
+        <span class="hint">点击标签筛选，或直接跳转对应分类</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="节目类型筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="叙事解谜">叙事解谜</button>
+        <button type="button" data-filter="恐怖悬疑">恐怖悬疑</button>
+        <button type="button" data-filter="治愈助眠">治愈助眠</button>
+        <button type="button" data-filter="连麦电台">连麦电台</button>
+        <button type="button" data-filter="观众共创">观众共创</button>
+        <button type="button" data-filter="设备教程">设备教程</button>
+      </div>
+      <div class="cat-grid" id="catGrid">
+        <a class="cat-card" href="#feat"><b>叙事解谜</b><span>雾港夜航、回声档案等重剧情作品</span></a>
+        <a class="cat-card" href="#feat"><b>恐怖悬疑</b><span>含全结局跑法与线索对照</span></a>
+        <a class="cat-card" href="#feat"><b>治愈助眠</b><span>无解说慢直播与环境音场次</span></a>
+        <a class="cat-card" href="#latest"><b>连麦电台</b><span>深夜连麦、听众投稿与点歌</span></a>
+        <a class="cat-card" href="#comments"><b>观众共创</b><span>剪辑精选、语录卡与二创素材</span></a>
+        <a class="cat-card" href="#guide"><b>设备教程</b><span>声卡调试、麦克风摆位与参数</span></a>
+        <a class="cat-card" href="#rank"><b>回放榜单</b><span>按热度与信息密度排序</span></a>
+        <a class="cat-card" href="#news"><b>开播预告</b><span>每周时间表与特别场安排</span></a>
+      </div>
+    </section>
+
+    <section id="deep" aria-labelledby="deep-h">
+      <div class="sec-head">
+        <h2 id="deep-h">深度<span>解析</span></h2>
+        <span class="hint">三类场次的差别与判断依据</span>
+      </div>
+      <div class="deep">
+        <h3>实况类与连麦类的节奏差异</h3>
+        <p>同一个主播的节目，节奏差别往往比想象中大。实况类以作品本身为骨架，观众的注意力跟着剧情走，Gary 的解说更像旁白，信息密度集中在文本解读和关卡拆解上；连麦类则相反，结构由听众的投稿与临场反应驱动，话题随时可能拐弯，高能片段是零散分布的。判断一期值不值得完整看完，可以先看它属于哪一类，再决定是「逐段看」还是「跳着找片段」。</p>
+        <p>以《雾港夜航》第 1—3 章为例，那期几乎没有废话，因为游戏本身就在持续给信息；而冬夜电台特辑如果按顺序看，前二十分钟其实相当平淡，真正的高点出现在第三位连麦者之后。<strong>连麦类更适合先看剪辑版，实况类更适合原速回放</strong>，这是追播时最实用的一条经验。</p>
+
+        <h3>剪辑版与原声回放怎么取舍</h3>
+        <p>社区里流通的剪辑版本通常更短、更有节奏，但会丢掉上下文。取舍的关键在于你想获得什么：</p>
+        <ul>
+          <li>想快速了解一个梗的来龙去脉，看剪辑版即可，多数剪辑会附上出处期数。</li>
+          <li>想做二创素材，必须回到原声回放，剪辑版往往已经加了字幕和 BGM，音轨不可直接复用。</li>
+          <li>想判断某期是否值得完整投入时间，先看剪辑版的前三分钟，再决定是否打开原片。</li>
+          <li>涉及剧情分析的场次，剪辑版容易漏掉关键台词，建议以原声为准。</li>
+        </ul>
+
+        <h3>几类作品的观看门槛</h3>
+        <p>叙事解谜类门槛最低，跟着走就能懂；恐怖悬疑类需要注意音量，Gary 常在 Jump Scare 前刻意压低声音，反而更容易被吓到；治愈助眠类几乎没有解说，适合当背景音，但如果想听清环境细节，建议戴耳机而不是外放。设备教程类则是纯工具向内容，可以直接跳到参数段，不必从头看。</p>
+        <p>另外值得一提的是一年一度的跨年通宵场：它混合了连麦、点歌和即时话题，时长超过八小时，完整性很高但密度不均。多数观众的做法是看剪辑合集，再挑自己感兴趣的时段回看原片。</p>
+      </div>
+    </section>
+
+    <section id="guide" aria-labelledby="guide-h">
+      <div class="sec-head">
+        <h2 id="guide-h">观看<span>路径</span></h2>
+        <span class="hint">第一次追播可以按这个顺序</span>
+      </div>
+      <div class="steps">
+        <div class="step"><div><b>先看一期连麦剪辑版</b><p>从「Gary 语录卡」或冬夜电台的高能片段入手，十分钟内能判断自己是否吃这种语感。</p></div></div>
+        <div class="step"><div><b>再挑一部实况完整看</b><p>如果偏好剧情，选《雾港夜航》前 3 章；如果偏好紧张感，选《回声档案》全结局。</p></div></div>
+        <div class="step"><div><b>确认自己能接受的时长</b><p>实况动辄三四小时，连麦常超过五小时。先看半小时，判断是否需要倍速或跳段。</p></div></div>
+        <div class="step"><div><b>订阅开播时间表</b><p>周四实况、周五连麦、周日剪辑专场，三条线节奏不同，按自己的作息挑一条跟。</p></div></div>
+        <div class="step"><div><b>进入共创环节</b><p>看过几期之后再投稿剪辑或参与话题征集，会比初次接触更容易被选中。</p></div></div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <div class="sec-head">
+        <h2 id="faq-h">常见<span>问题</span></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>彩虹男gary直播一般多久开一次？</summary>
+          <p>固定节奏是每周四实况、每周五深夜连麦、每周日剪辑精选，共三场。遇到新游戏发售或特别企划会临时加场，加场信息一般提前两三天在公告条更新。</p>
+        </details>
+        <details>
+          <summary>深夜连麦和普通游戏实况有什么区别？</summary>
+          <p>实况以游戏进程为骨架，解说围绕剧情与关卡展开；连麦没有固定脚本，由听众投稿和现场话题推动，节奏更松散，高能片段也更零散。想快速了解风格，建议先看连麦的剪辑版。</p>
+        </details>
+        <details>
+          <summary>第一次接触从哪一期开始看比较好？</summary>
+          <p>如果喜欢剧情向，从《雾港夜航》第 1—3 章开始；如果只是想感受氛围，先看冬夜电台特辑的前三段连麦。两期都能在精选回放里直接找到。</p>
+        </details>
+        <details>
+          <summary>回放和剪辑版的内容差多少？</summary>
+          <p>剪辑版通常是原片的十分之一到五分之一，会删掉等待、读档和重复段落，也可能重新配字幕与 BGM。做二创或核对台词时，应以原声回放为准。</p>
+        </details>
+        <details>
+          <summary>《回声档案》的五个结局有固定顺序吗？</summary>
+          <p>游戏本身没有强制顺序，但第五结局需要前四条线索全部触发。Gary 那期实况是按「两条主线先跑、再补隐藏线索」的顺序走的，跟着看不容易漏。</p>
+        </details>
+        <details>
+          <summary>想模仿那种近耳低语的音色，需要什么设备？</summary>
+          <p>关键不在价位而在摆位与降噪阈值。设备实录那期给出的方案是麦克风偏侧 15 度、降噪阈值调低、监听音量压到能听清齿音的程度，具体参数在回放第 26 分钟有完整演示。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="comments" aria-labelledby="comments-h">
+      <div class="sec-head">
+        <h2 id="comments-h">社区<span>评论</span></h2>
+        <span class="hint">16 条来自追播观众的留言</span>
+      </div>
+      <div class="comments">
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ffb84d">夜</span><span class="name">夜航船票</span></div><p>第 41 期第三位连麦者讲的那段真的太戳了，我反复听了三遍。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#4fd1c5">雾</span><span class="name">雾港码头工</span></div><p>《雾港夜航》那期把三条支线捋得很清楚，比我自己玩还明白。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8b7bff">回</span><span class="name">回声收集者</span></div><p>全结局那期的白板关系图建议单独出一张图，暂停截图太麻烦了。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ff7a59">慢</span><span class="name">慢速列车员</span></div><p>无解说那期很适合睡前放，就是音量得调小，不然列车进站会吓一跳。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ffb84d">语</span><span class="name">语录卡收藏家</span></div><p>100 条语录卡整理得挺用心，时间戳都标了，做二创省事很多。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#4fd1c5">调</span><span class="name">调音台新手</span></div><p>照着设备那期的参数调了一遍，确实比默认设置好听，就是齿音有点重。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8b7bff">剪</span><span class="name">剪刀手阿岚</span></div><p>剪辑精选专场的点评挺实在，尤其讲卡点那段，比很多教程讲得清楚。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ff7a59">通</span><span class="name">通宵第八年</span></div><p>跨年场八小时真的顶不住，凌晨三点那段确实最好笑，其他段可以跳。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ffb84d">冬</span><span class="name">冬夜听众</span></div><p>连麦改成 23:30 之后反而更适合我了，之前老是赶不上开头。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#4fd1c5">档</span><span class="name">档案室小周</span></div><p>第五结局的两条隐藏线索我找了两周，原来触发条件在第二章就埋了。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8b7bff">半</span><span class="name">半糖不加冰</span></div><p>说实话前二十分钟的连麦有点平，但后面越来越上头，建议耐心点。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ff7a59">录</span><span class="name">录音笔小陈</span></div><p>希望能出个纯音频版，通勤路上听连麦比看画面方便多了。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ffb84d">重</span><span class="name">重看第三遍</span></div><p>《慢速列车》音轨断裂修好了，之前那版第 47 分钟确实会突然静音。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#4fd1c5">征</span><span class="name">征稿常客</span></div><p>第 7 回征稿主题是「最想重看的一段」，我准备投冬夜电台那期。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8b7bff">榜</span><span class="name">榜单观察员</span></div><p>《回声档案》升到第二合理，那期的信息密度确实高。</p></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#ff7a59">新</span><span class="name">新来的一枚</span></div><p>刚补完前三章，想问问后面章节有没有特别难的解谜，怕卡关。</p></div>
+      </div>
+    </section>
+
+    <section id="news" aria-labelledby="news-h">
+      <div class="sec-head">
+        <h2 id="news-h">相关<span>资讯</span></h2>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news1/600/400" width="600" height="400" loading="lazy" alt="雾港夜航新版本首播资讯配图">
+          <div><div class="date">12 月 1 日</div><h4>《雾港夜航》新版本定档 12 月 5 日首播</h4><p>新增两章内容与一条隐藏支线，Gary 将在首播当晚同步试玩，预约已开放。</p></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news2/600/400" width="600" height="400" loading="lazy" alt="深夜连麦冬夜电台特辑资讯配图">
+          <div><div class="date">11 月 29 日</div><h4>冬夜电台特辑回放播放量破五十万</h4><p>第 41 期成为频道内单期播放最高的一场连麦，第三位连麦者片段被大量转发。</p></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news3/600/400" width="600" height="400" loading="lazy" alt="观众剪辑精选征稿资讯配图">
+          <div><div class="date">11 月 27 日</div><h4>观众剪辑精选第 7 回征稿启动</h4><p>本期主题为「最想重看的一段」，截稿 12 月 8 日，入选作品将在周日专场播放。</p></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news4/600/400" width="600" height="400" loading="lazy" alt="开播时间调整资讯配图">
+          <div><div class="date">11 月 17 日</div><h4>周五连麦开播时间调整为 23:30</h4><p>调整后与实况场次间隔更宽裕，主播表示会相应延长连麦时长约半小时。</p></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news5/600/400" width="600" height="400" loading="lazy" alt="连麦嘉宾名录更新资讯配图">
+          <div><div class="date">11 月 23 日</div><h4>连麦嘉宾名录新增六位常驻听众</h4><p>名录标注了每位嘉宾首次出场的期数与常聊话题，方便回看时定位。</p></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gary-news6/600/400" width="600" height="400" loading="lazy" alt="跨年通宵场话题征集资讯配图">
+          <div><div class="date">11 月 12 日</div><h4>跨年通宵连麦开放话题征集</h4><p>今年仍为八小时场，话题征集截止 12 月 20 日，入选话题将在直播中逐一回应。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="rank" aria-labelledby="rank-h">
+      <div class="sec-head">
+        <h2 id="rank-h">回放<span>榜单</span></h2>
+        <span class="hint">第 4 期 · 按热度与信息密度综合排序</span>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><span class="rank-no">1</span><div><div class="rank-name">深夜连麦第 41 期 · 冬夜电台</div><div class="rank-sub">连麦电台 · 5 小时 06 分</div></div><span class="rank-val">9.7</span></div>
+        <div class="rank-item"><span class="rank-no">2</span><div><div class="rank-name">《回声档案》全结局实况</div><div class="rank-sub">恐怖悬疑 · 6 小时 23 分</div></div><span class="rank-val">9.1</span></div>
+        <div class="rank-item"><span class="rank-no">3</span><div><div class="rank-name">《雾港夜航》第 1—3 章实况</div><div class="rank-sub">叙事解谜 · 4 小时 12 分</div></div><span class="rank-val">9.4</span></div>
+        <div class="rank-item"><span class="rank-no">4</span><div><div class="rank-name">「Gary 语录卡」100 条合集</div><div class="rank-sub">名场面 · 持续更新</div></div><span class="rank-val">9.2</span></div>
+        <div class="rank-item"><span class="rank-no">5</span><div><div class="rank-name">跨年通宵连麦 8 小时实录</div><div class="rank-sub">特别场 · 8 小时 02 分</div></div><span class="rank-val">9.0</span></div>
+        <div class="rank-item"><span class="rank-no">6</span><div><div class="rank-name">观众剪辑精选专场 第 6 回</div><div class="rank-sub">观众共创 · 3 小时 40 分</div></div><span class="rank-val">8.9</span></div>
+        <div class="rank-item"><span class="rank-no">7</span><div><div class="rank-name">《慢速列车》无解说慢直播</div><div class="rank-sub">治愈助眠 · 3 小时整</div></div><span class="rank-val">8.6</span></div>
+        <div class="rank-item"><span class="rank-no">8</span><div><div class="rank-name">直播设备与声卡调试实录</div><div class="rank-sub">设备教程 · 1 小时 55 分</div></div><span class="rank-val">8.4</span></div>
+      </div>
+    </section>
+
+    <section id="related" aria-labelledby="related-h">
+      <div class="sec-head">
+        <h2 id="related-h">延伸<span>推荐</span></h2>
+        <span class="hint">相关方向与具体条目</span>
+      </div>
+      <div class="tag-index">
+        <a href="#feat">雾港夜航隐藏支线</a>
+        <a href="#feat">回声档案线索表</a>
+        <a href="#latest">冬夜电台连麦语录</a>
+        <a href="#guide">近耳低语音色调试</a>
+        <a href="#comments">观众二创剪辑教程</a>
+        <a href="#rank">跨年场高能时段索引</a>
+        <a href="#latest">连麦嘉宾出场期数</a>
+        <a href="#faq">慢速列车环境音场次</a>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="col-right" aria-label="辅助栏">
+    <div class="panel">
+      <div class="panel-title">正在被回看</div>
+      <div class="hot-list">
+        <div class="hot-item"><span class="n">1</span><div><b>冬夜电台第三位连麦者</b><span>单条剪辑 · 播放 12.4 万</span></div></div>
+        <div class="hot-item"><span class="n">2</span><div><b>雾港夜航第二章灯塔对话</b><span>原声片段 · 8.9 万</span></div></div>
+        <div class="hot-item"><span class="n">3</span><div><b>回声档案白板关系图</b><span>攻略截图 · 7.2 万</span></div></div>
+        <div class="hot-item"><span class="n">4</span><div><b>跨年场凌晨三点段</b><span>时段索引 · 6.5 万</span></div></div>
+        <div class="hot-item"><span class="n">5</span><div><b>设备调试第 26 分钟</b><span>教程片段 · 5.8 万</span></div></div>
+        <div class="hot-item"><span class="n">6</span><div><b>慢速列车进站环境音</b><span>助眠片段 · 4.3 万</span></div></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">开播时间表</div>
+      <div class="sched">
+        <div class="sched-row"><span>周四 21:00</span><span>游戏实况</span></div>
+        <div class="sched-row"><span>周五 23:30</span><span>深夜连麦</span></div>
+        <div class="sched-row"><span>周日 20:00</span><span>剪辑精选</span></div>
+        <div class="sched-row"><span>12-05 21:00</span><span>雾港夜航首播</span></div>
+        <div class="sched-row"><span>12-31 22:00</span><span>跨年通宵场</span></div>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13Z" stroke="#1a1206" stroke-width="1.8"/>
+              <path d="M9 9.2l6 2.8-6 2.8V9.2Z" fill="#1a1206"/>
+            </svg>
+          </span>
+          <span class="brand-name">彩虹男gary<em>直播</em></span>
+        </div>
+        <p>由观众自发维护的回放档案与追播社区，收录游戏实况、深夜连麦与二创剪辑，非主播官方账号，内容以整理与索引为主。</p>
+      </div>
+      <div class="footer-col">
+        <h5>节目</h5>
+        <a href="#feat">精选回放</a>
+        <a href="#latest">最新更新</a>
+        <a href="#cats">节目分类</a>
+        <a href="#rank">回放榜单</a>
+      </div>
+      <div class="footer-col">
+        <h5>指南</h5>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看路径</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">相关资讯</a>
+      </div>
+      <div class="footer-col">
+        <h5>社区</h5>
+        <a href="#comments">社区评论</a>
+        <a href="#related">延伸推荐</a>
+        <a href="#overview">内容概览</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>数据说明：回放期数、热度与播放量为社区统计示例，随更新滚动调整。</span>
+      <span>© 2026 彩虹男gary直播 · 观众维护的非官方档案站</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input=document.getElementById('searchInput');
+  var btn=document.getElementById('searchBtn');
+  var grid=document.getElementById('featureGrid');
+  var noResult=document.getElementById('noResult');
+  var cards=grid?Array.prototype.slice.call(grid.querySelectorAll('.card')):[];
+  var newsItems=Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var updateItems=Array.prototype.slice.call(document.querySelectorAll('.update-item'));
+  var allNodes=cards.concat(newsItems,updateItems);
+
+  function runSearch(){
+    var q=(input.value||'').trim().toLowerCase();
+    if(!q){
+      allNodes.forEach(function(n){n.style.display='';});
+      if(noResult)noResult.style.display='none';
+      return;
+    }
+    var hit=0;
+    allNodes.forEach(function(n){
+      var text=n.textContent.toLowerCase();
+      var match=text.indexOf(q)>-1;
+      n.style.display=match?'':'none';
+      if(match)hit++;
+    });
+    if(noResult)noResult.style.display=hit?'none':'block';
+  }
+  if(btn)btn.addEventListener('click',runSearch);
+  if(input){
+    input.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();runSearch();}
+    });
+    input.addEventListener('input',function(){
+      if(input.value.trim()==='')runSearch();
+    });
+  }
+
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filter-bar button'));
+  var catCards=Array.prototype.slice.call(document.querySelectorAll('.cat-card'));
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      var f=b.getAttribute('data-filter');
+      catCards.forEach(function(c){
+        if(f==='all'){c.classList.remove('hide');return;}
+        var title=c.querySelector('b').textContent;
+        c.classList.toggle('hide',title.indexOf(f)===-1&&f!=='all');
+      });
+    });
+  });
+})();
+</script>
+</body>
+  </html>
